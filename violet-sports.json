@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Tottenham Hotspur",
-        "Fulham"
+        "Chelsea",
+        "Liverpool"
       ],
-      "startsAt": "2026-12-03T20:00:00+00:00",
+      "startsAt": "2026-12-05T12:30:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
     }
   ]
 }
