@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Arsenal",
-        "Bournemouth"
+        "Hull City",
+        "Tottenham Hotspur"
       ],
-      "startsAt": "2026-12-13T14:00:00+00:00",
+      "startsAt": "2026-12-14T20:00:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
     }
   ]
 }
