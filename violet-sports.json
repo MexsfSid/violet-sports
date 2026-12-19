@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Brentford",
-        "Newcastle United"
+        "Bournemouth",
+        "Coventry City"
       ],
-      "startsAt": "2026-12-19T12:30:00+00:00",
+      "startsAt": "2026-12-19T15:00:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
     }
   ]
 }
