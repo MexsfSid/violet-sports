@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Arsenal",
-        "Manchester United"
+        "Chelsea",
+        "Aston Villa"
       ],
-      "startsAt": "2026-12-20T16:30:00+00:00",
+      "startsAt": "2026-12-21T20:00:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
     }
   ]
 }
