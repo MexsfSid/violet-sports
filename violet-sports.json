@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Aston Villa",
-        "Leeds United"
+        "Hull City",
+        "Liverpool"
       ],
-      "startsAt": "2026-12-26T12:30:00+00:00",
+      "startsAt": "2026-12-26T17:30:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
     }
   ]
 }
