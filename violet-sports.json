@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Coventry City",
-        "Chelsea"
+        "Manchester United",
+        "Nottingham Forest"
       ],
-      "startsAt": "2026-12-27T14:00:00+00:00",
+      "startsAt": "2026-12-27T16:30:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
     }
   ]
 }
