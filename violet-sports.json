@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Manchester United",
-        "Nottingham Forest"
+        "Tottenham Hotspur",
+        "Brighton and Hove Albion"
       ],
-      "startsAt": "2026-12-27T16:30:00+00:00",
+      "startsAt": "2026-12-29T19:30:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
     }
   ]
 }
