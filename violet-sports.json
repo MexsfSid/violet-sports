@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Manchester United",
-        "Sunderland"
+        "Leeds United",
+        "Everton"
       ],
-      "startsAt": "2026-12-30T19:30:00+00:00",
+      "startsAt": "2027-01-01T20:00:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
     }
   ]
 }
