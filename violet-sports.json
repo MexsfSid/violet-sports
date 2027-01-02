@@ -3,14 +3,14 @@
     {
       "competition": "English Premier League",
       "participants": [
-        "Brighton and Hove Albion",
-        "Manchester United"
+        "Bournemouth",
+        "Aston Villa"
       ],
-      "startsAt": "2027-01-02T12:30:00+00:00",
+      "startsAt": "2027-01-02T17:30:00+00:00",
       "status": "upcoming",
       "featured": true,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
     }
   ]
 }
